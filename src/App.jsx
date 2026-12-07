@@ -22,7 +22,7 @@ const nav = [['Inicio','#inicio'],['Sobre mí','#sobre-mi'],['Habilidades','#hab
 export default function App() {
   const [menuOpen,setMenuOpen] = useState(false);
   const [copied,setCopied] = useState(false);
-  const email = 'TU_CORREO@ejemplo.com';
+  const email = 'gdomingueza192@outlook.es';
   const copyEmail = async () => {
     try { await navigator.clipboard.writeText(email); setCopied(true); window.setTimeout(()=>setCopied(false),1800); }
     catch { window.location.href = `mailto:${email}`; }
@@ -93,7 +93,7 @@ export default function App() {
       <section className="contact-section section-wrap" id="contacto"><div className="contact-panel"><div className="section-kicker">05 / CONTACTO</div>
         <div className="contact-content"><div><h2>¿Tienes un proyecto<br/>en mente<span className="gradient-text">?</span></h2><p>Estoy abierto a nuevas oportunidades profesionales y proyectos de desarrollo. Cuéntame qué tienes en mente.</p></div>
           <div className="contact-actions"><a className="button button-primary" href={`mailto:${email}?subject=Contacto%20desde%20tu%20portafolio`}>Enviar un correo <Send size={16}/></a><button className="button button-ghost" onClick={copyEmail}>{copied?'Correo copiado':'Copiar correo'} {copied?<CheckCircle2 size={16}/>:<Mail size={16}/>}</button></div></div>
-        <div className="contact-socials"><a href="https://github.com/GenaroDominguez96" target="_blank" rel="noreferrer"><Github size={17}/> GitHub <ArrowUpRight size={13}/></a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn <ArrowUpRight size={13}/></a><span><BriefcaseBusiness size={16}/> Disponible para oportunidades</span></div>
+        <div className="contact-socials"><a href="https://github.com/GenaroDominguez96" target="_blank" rel="noreferrer"><Github size={17}/> GitHub <ArrowUpRight size={13}/></a><a href="https://www.linkedin.com/in/genaro-armando-dominguez-alejandre-378b4144a/" target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn <ArrowUpRight size={13}/></a><span><BriefcaseBusiness size={16}/> Disponible para oportunidades</span></div>
       </div></section>
     </main>
     <footer className="footer section-wrap"><a className="brand" href="#inicio"><span className="brand-mark">GD</span><span>GENARO<span className="brand-dot">.</span></span></a><span>Diseñado y desarrollado por Genaro Domínguez</span><span>© {new Date().getFullYear()} · Todos los derechos reservados</span></footer>
