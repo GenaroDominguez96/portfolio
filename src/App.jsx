@@ -79,11 +79,11 @@ export default function App() {
         <div className="section-kicker">02 / EXPERIENCIA APLICADA</div>
         <div className="experience-heading"><h2>Experiencia construida<br/><span className="muted-heading">resolviendo problemas reales.</span></h2><p>Mi trayectoria profesional comenzó en 2018 y me ha llevado por distintas empresas y equipos de tecnología. Desde 2019 trabajo con PHP y Laravel, combinando desarrollo de producto, lógica de negocio e integración de sistemas.</p></div>
         <div className="career-timeline">
-          <article className="career-entry"><div className="career-year">2023</div><div className="career-copy"><h3>TAF Solutions</h3><p>Desarrollo y evolución de soluciones empresariales.</p></div><span className="career-current">Desde 2023</span></article>
+          <article className="career-entry"><div className="career-year">2023</div><div className="career-copy"><h3>TAF Solutions</h3></div><span className="career-current">Desde 2023</span></article>
           <article className="career-entry"><div className="career-year">2022</div><div className="career-copy"><h3>Redblakk</h3></div></article>
           <article className="career-entry"><div className="career-year">2020</div><div className="career-copy"><h3>Pulsetech</h3></div></article>
-          <article className="career-entry"><div className="career-year">2019</div><div className="career-copy"><h3>Chilaquil Software Labs</h3><p>Inicio de experiencia con PHP y Laravel.</p></div></article>
-          <article className="career-entry"><div className="career-year">2018</div><div className="career-copy"><h3>Procesa Digital</h3><p>Inicio de trayectoria profesional en tecnología.</p></div></article>
+          <article className="career-entry"><div className="career-year">2019</div><div className="career-copy"><h3>Chilaquil Software Labs</h3></div></article>
+          <article className="career-entry"><div className="career-year">2018</div><div className="career-copy"><h3>Procesa Digital</h3></div></article>
         </div>   </section>
       <section className="skills-section section-wrap" id="habilidades">
         <div className="section-heading"><div><div className="section-kicker">03 / HABILIDADES</div><h2>Mi stack <span className="gradient-text">tecnológico.</span></h2></div><p>Herramientas que utilizo para diseñar, desarrollar y mantener soluciones digitales.</p></div>
