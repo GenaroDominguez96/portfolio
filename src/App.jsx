@@ -48,7 +48,7 @@ export default function App() {
         <div className="hero-visual hero-portrait">
           <div className="portrait-glow"/>
           <div className="portrait-frame">
-            <img src="/images/genaro.webp" alt="Retrato profesional de Genaro Domínguez" />
+            <img src="/images/profile.png" alt="Retrato profesional de Genaro Domínguez" />
           </div>
           <div className="floating-chip chip-top"><span className="chip-icon"><Terminal size={16}/></span><span><b>Full Stack</b><small>Web development</small></span></div>
           <div className="floating-chip chip-bottom"><span className="chip-icon chip-icon-purple"><BrainCircuit size={17}/></span><span><b>AI + Innovation</b><small>Ideas into products</small></span></div>
