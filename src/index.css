@@ -23,3 +23,10 @@
 
 .career-timeline{position:relative;border-top:1px solid #ffffff17;margin-top:8px}.career-entry{position:relative;display:grid;grid-template-columns:82px 1fr auto;align-items:center;gap:20px;padding:21px 8px;border-bottom:1px solid #ffffff17}.career-year{font:13px 'DM Mono',monospace;color:#b69aff}.career-copy h3{font-size:15px;letter-spacing:-.3px;margin:0}.career-copy p{font-size:10px;line-height:1.7;color:#9291a0;margin:6px 0 0}.career-current{font:9px 'DM Mono',monospace;color:#8bd5a5;border:1px solid #8bd5a533;background:#8bd5a50b;padding:6px 9px;border-radius:5px}
 @media(max-width:650px){.career-entry{grid-template-columns:55px 1fr;gap:12px;padding:18px 2px}.career-current{grid-column:2;justify-self:start;margin-top:-5px}.career-copy h3{font-size:13px}}
+
+/* Retrato profesional en portada */
+.hero-portrait{isolation:isolate}
+.portrait-glow{position:absolute;width:370px;height:370px;border-radius:50%;background:radial-gradient(circle,#8e6be54a 0%,#4566a51c 52%,transparent 72%);filter:blur(14px);z-index:-1}
+.portrait-frame{width:min(390px,82%);aspect-ratio:1;border-radius:50%;overflow:hidden;border:1px solid #b99aff88;box-shadow:0 0 0 10px #ffffff08,0 25px 85px #000b,0 0 55px #8e6be533;background:#171722}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+@media(max-width:650px){.portrait-frame{width:min(300px,78%)}.portrait-glow{width:290px;height:290px}}
