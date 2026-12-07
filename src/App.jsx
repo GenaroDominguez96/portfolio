@@ -45,25 +45,12 @@ export default function App() {
           <div className="hero-actions"><a className="button button-primary" href="#proyectos">Explorar proyectos <ArrowUpRight size={17}/></a><a className="button button-ghost" href="#contacto">Contactarme <Mail size={16}/></a></div>
           <div className="hero-meta"><span><Code2 size={15}/> Full Stack Development</span><span><Globe2 size={15}/> Toluca, México</span></div>
         </div>
-        <div className="hero-visual">
-          <div className="visual-grid"/>
-          <div className="code-window">
-            <div className="window-bar"><div className="window-dots"><i/><i/><i/></div><span>developer.ts</span><span className="window-lock">●</span></div>
-            <div className="code-content">
-              <div><span className="line-no">01</span><span className="code-purple">const</span> <span className="code-blue">developer</span> = {'{'}</div>
-              <div><span className="line-no">02</span>&nbsp;&nbsp;name: <span className="code-green">'Genaro Domínguez'</span>,</div>
-              <div><span className="line-no">03</span>&nbsp;&nbsp;role: <span className="code-green">'Full Stack Developer'</span>,</div>
-              <div><span className="line-no">04</span>&nbsp;&nbsp;focus: [</div>
-              <div><span className="line-no">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span className="code-green">'Business software'</span>,</div>
-              <div><span className="line-no">06</span>&nbsp;&nbsp;&nbsp;&nbsp;<span className="code-green">'Web applications'</span>,</div>
-              <div><span className="line-no">07</span>&nbsp;&nbsp;&nbsp;&nbsp;<span className="code-green">'AI integrations'</span></div>
-              <div><span className="line-no">08</span>&nbsp;&nbsp;],</div>
-              <div><span className="line-no">09</span>&nbsp;&nbsp;passion: <span className="code-orange">true</span></div>
-              <div><span className="line-no">10</span>{'}'};</div><div className="code-cursor">▍</div>
-            </div>
-            <div className="window-footer"><span><span className="status-dot"/> Ready to build</span><span>UTF-8&nbsp;&nbsp; TypeScript</span></div>
+        <div className="hero-visual hero-portrait">
+          <div className="portrait-glow"/>
+          <div className="portrait-frame">
+            <img src="/images/genaro.webp" alt="Retrato profesional de Genaro Domínguez" />
           </div>
-          <div className="floating-chip chip-top"><span className="chip-icon"><Terminal size={16}/></span><span><b>Clean code</b><small>Built to scale</small></span></div>
+          <div className="floating-chip chip-top"><span className="chip-icon"><Terminal size={16}/></span><span><b>Full Stack</b><small>Web development</small></span></div>
           <div className="floating-chip chip-bottom"><span className="chip-icon chip-icon-purple"><BrainCircuit size={17}/></span><span><b>AI + Innovation</b><small>Ideas into products</small></span></div>
         </div>
         <a className="scroll-cue" href="#sobre-mi"><span>SCROLL PARA EXPLORAR</span><ArrowDown size={14}/></a>
