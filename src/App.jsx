@@ -12,8 +12,8 @@ const projects = [
 ];
 
 const skillGroups = [
-  { icon:Code2, title:'Backend', skills:['PHP','Laravel','REST APIs','Artisan','Queue Jobs','Integraciones'] },
-  { icon:Layers3, title:'Frontend', skills:['React','Vue 3','JavaScript','Vite','Tailwind CSS','Bootstrap','Sass'] },
+  { icon:Code2, title:'Backend', skills:['PHP','Laravel','Zend Framework','CodeIgniter','Node.js','REST APIs','Artisan','Queue Jobs'] },
+  { icon:Layers3, title:'Frontend', skills:['Vue.js','React','Angular','Livewire','JavaScript','Vite','Tailwind CSS','Bootstrap','Sass'] },
   { icon:Database, title:'Datos e infraestructura', skills:['MySQL','Redis','AWS Lightsail','Nginx','Railway','Git'] },
   { icon:BrainCircuit, title:'Inteligencia artificial', skills:['OpenAI API','Gemini API','Asistentes IA','Integración de servicios'] },
 ];
@@ -77,7 +77,7 @@ export default function App() {
 
       <section className="experience-section section-wrap" id="experiencia">
         <div className="section-kicker">02 / EXPERIENCIA APLICADA</div>
-        <div className="experience-heading"><h2>Experiencia construida<br/><span className="muted-heading">resolviendo problemas reales.</span></h2><p>Mi trayectoria profesional comenzó en 2018 y me ha llevado por distintas empresas y equipos de tecnología. Desde 2019 trabajo con PHP y Laravel, combinando desarrollo de producto, lógica de negocio e integración de sistemas.</p></div>
+        <div className="experience-heading"><h2>Experiencia construida<br/><span className="muted-heading">resolviendo problemas reales.</span></h2><p>Mi trayectoria profesional comenzó en 2018 y me ha permitido trabajar con distintos ecosistemas: Laravel, Zend Framework, CodeIgniter y Node.js en backend; Vue.js, React, Angular y Livewire en frontend. Desde 2019 trabajo con PHP y Laravel, combinando desarrollo de producto, lógica de negocio e integración de sistemas.</p></div>
         <div className="career-timeline">
           <article className="career-entry"><div className="career-year">2023</div><div className="career-copy"><h3>TAF Solutions</h3><p>Desarrollador web</p></div><span className="career-current">Desde 2023</span></article>
           <article className="career-entry"><div className="career-year">2022</div><div className="career-copy"><h3>Redblakk</h3><p>Desarrollador web</p></div></article>
