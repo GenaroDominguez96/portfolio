@@ -6,9 +6,10 @@ import {
 } from 'lucide-react';
 
 const projects = [
-  { number:'01', name:'TAF Solutions', type:'Software empresarial', description:'Evolución y desarrollo de módulos para una plataforma empresarial: contabilidad, tesorería, inventarios, cuentas por cobrar y reportes financieros.', stack:['Laravel','PHP','MySQL','JavaScript','APIs'], outcome:'Procesos administrativos y financieros integrados en una misma plataforma.', link:'https://gitlab.com/tecnologia-administraci-n-y-finanzas/desarrollo-taf', linkLabel:'Repositorio / organización', tone:'violet' },
-  { number:'02', name:'VentasLite', type:'Plataforma web + IA', description:'Aplicación para gestión de ventas con una interfaz moderna y un asistente de inteligencia artificial para apoyar la consulta de información.', stack:['Laravel 13','React 18','Tailwind CSS','MySQL','AI APIs'], outcome:'Arquitectura separada en API y frontend, preparada para evolucionar como producto SaaS.', link:'https://ventaslite-web-production.up.railway.app/', linkLabel:'Ver aplicación', tone:'blue' },
-  { number:'03', name:'Bigwin', type:'Lealtad y recompensas', description:'Plataforma de recompensas para ventas de productos farmacéuticos, con registro de usuarios, farmacias, dependientes, regiones, tickets y puntos.', stack:['Laravel','PHP','MySQL','JavaScript'], outcome:'Administración de catálogos, participantes y mecánicas de acumulación de puntos.', link:'https://gitlab.com/tecnologia-administraci-n-y-finanzas/desarrollo-taf', linkLabel:'Consultar experiencia', tone:'green' },
+  { number:'01', name:'TAF Solutions', type:'Software empresarial', description:'Evolución y desarrollo de módulos para una plataforma empresarial: contabilidad, tesorería, inventarios, cuentas por cobrar y reportes financieros.', stack:['Laravel','PHP','MySQL','JavaScript','APIs'], outcome:'Procesos administrativos y financieros integrados en una misma plataforma.', tone:'violet' },
+  { number:'02', name:'VentasLite', type:'Plataforma web + IA', description:'Aplicación para gestión de ventas con una interfaz moderna y un asistente de inteligencia artificial para apoyar la consulta de información.', stack:['Laravel 13','React 18','Tailwind CSS','MySQL','AI APIs'], outcome:'Arquitectura separada en API y frontend, preparada para evolucionar como producto SaaS.', tone:'blue' },
+  { number:'03', name:'Bigwin', type:'Lealtad y recompensas', description:'Plataforma de recompensas para ventas de productos farmacéuticos, con registro de usuarios, farmacias, dependientes, regiones, tickets y puntos.', stack:['Laravel','PHP','MySQL','JavaScript'], outcome:'Administración de catálogos, participantes y mecánicas de acumulación de puntos.', tone:'green' },
+  { number:'04', name:'Yamaha Motos', type:'Actualización web', description:'Participación en la actualización del sitio web de Yamaha Motos a una nueva versión, renovando su presencia digital y la experiencia de navegación.', stack:['Sitio web','Actualización de versión'], outcome:'Evolución y modernización de la página web de la marca.', tone:'red' },
 ];
 
 const skillGroups = [
@@ -81,7 +82,6 @@ export default function App() {
         <div className="projects-list">{projects.map(project=><article className={`project-card ${project.tone}`} key={project.number}>
           <div className="project-number">{project.number}</div>
           <div className="project-main"><div className="project-type">{project.type}</div><h3>{project.name}</h3><p>{project.description}</p><div className="project-stack">{project.stack.map(item=><span key={item}>{item}</span>)}</div><div className="project-outcome"><CheckCircle2 size={15}/><span>{project.outcome}</span></div></div>
-          <a className="project-link" href={project.link} target="_blank" rel="noreferrer" aria-label={`${project.linkLabel}: ${project.name}`}><ArrowUpRight size={21}/><span>{project.linkLabel}</span></a>
         </article>)}</div>
         <p className="project-disclaimer">Los proyectos se presentan como experiencia y trabajo de desarrollo. La participación, alcance y disponibilidad pública pueden variar según el proyecto.</p>
       </section>
